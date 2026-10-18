@@ -1,98 +1,177 @@
-<!-- ═══════════════════════════════════════════════════════════════════
+<!-- ═══════════════════════════════════════════════════════════════════════
      Anshuman Prakash · GitHub Profile README
-     All stats/cards below are live widgets — they update on their own.
-     ═══════════════════════════════════════════════════════════════════ -->
+     Goes in the repo  Anshuman-Prakash/Anshuman-Prakash  (same name as your username)
+     Upload banner.svg and footer.svg into an  assets/  folder in that same repo.
+     Every card / stat below is a live widget and updates on its own.
+     ═══════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<!-- ░░ Animated header banner ░░ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=230&section=header&text=Anshuman%20Prakash&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20MERN%20Developer%20%7C%20Aspiring%20SDE%20%7C%20DSA%20Enthusiast&descAlignY=58&descSize=19&descColor=a78bfa" alt="Anshuman Prakash — Full Stack MERN Developer" />
+<img width="100%" src="./assets/banner.svg" alt="Anshuman Prakash — Software Engineer, GenAI and Full-Stack Builder" />
 
-<!-- ░░ Typing animation ░░ -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&random=false&width=720&height=60&lines=Hi%2C+I%27m+Anshuman+%F0%9F%91%8B;Full+Stack+MERN+Developer+%F0%9F%92%BB;Aspiring+Software+Development+Engineer+%F0%9F%8E%AF;I+turn+coffee+into+REST+APIs+%E2%98%95;Solving+DSA+on+LeetCode+in+C%2B%2B+%F0%9F%A7%A0;Open+to+SDE+Internships+%26+Full-time+Roles+%F0%9F%9A%80" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=760&height=56&lines=I+build+LLM+agents+that+don't+hallucinate+numbers+%F0%9F%A7%A0;LangGraph+%C2%B7+RAG+%C2%B7+Vector+Search+%C2%B7+Local+LLMs+%F0%9F%A4%96;Full-stack+APIs+in+Node%2C+Express+%26+FastAPI+%E2%9A%99%EF%B8%8F;Amazon+HackOn+2026+Semi-Finalist+%F0%9F%8F%86;LeetCode+1711%2B+%C2%B7+500%2B+problems+in+C%2B%2B+%F0%9F%92%A1;Open+to+SDE+%2F+AI+%2F+GenAI+roles+from+Jan+2027+%F0%9F%9A%80" alt="Typing animation" />
 
-<br/>
-
-<!-- ░░ Quick signals ░░ -->
 <p>
-  <img src="https://komarev.com/ghpvc/?username=anshuman-prakash&label=Profile+Views&color=7c3aed&style=for-the-badge" alt="Profile views" />
-  &nbsp;
-  <a href="https://github.com/anshuman-prakash?tab=followers"><img src="https://img.shields.io/github/followers/anshuman-prakash?label=Followers&style=for-the-badge&color=7c3aed&logo=github&logoColor=white" alt="GitHub followers" /></a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20Work-SDE%20Intern%20%7C%20Full--time-16a34a?style=for-the-badge" alt="Open to work" />
+  <img src="https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20Work-SDE%20%C2%B7%20AI%20%C2%B7%20GenAI-16a34a?style=for-the-badge" alt="Open to work" />
+  <img src="https://img.shields.io/badge/Available-Jan%202027-0e7490?style=for-the-badge" alt="Available from January 2027" />
 </p>
 
-<!-- ░░ Primary call-to-action buttons ░░
-     🔁 Point the Resume button at a direct PDF link (Drive / your site) when ready. -->
 <p>
-  <a href="https://www.anshumanprakash.in/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-anshumanprakash.in-7C3AED?style=for-the-badge" alt="Portfolio" /></a>
-  &nbsp;
-  <a href="https://www.anshumanprakash.in/"><img src="https://img.shields.io/badge/%F0%9F%93%84%20Resume-View-1f2937?style=for-the-badge" alt="Resume" /></a>
-  &nbsp;
-  <a href="mailto:nakulsrivastava2004@gmail.com"><img src="https://img.shields.io/badge/%F0%9F%93%AC%20Email-Say%20hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/anshuman-prakash-7a6008299/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.anshumanprakash.in/"><img src="https://img.shields.io/badge/Portfolio-anshumanprakash.in-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/anshuman-prakash-7a6008299/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:nakulsrivastava2004@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://leetcode.com/u/anshumanprakash/"><img src="https://img.shields.io/badge/LeetCode-1711%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <!-- 🔁 Point this at a direct PDF of your resume (Drive / your site) -->
+  <a href="https://www.anshumanprakash.in/"><img src="https://img.shields.io/badge/Resume-PDF-111827?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
 </p>
 
 </div>
 
 > [!IMPORTANT]
-> **⚡ Recruiter TL;DR — the 30-second version**
->
-> - 💻 **Full Stack MERN Developer** with **3 months of industry experience** as a Software Development Intern
-> - 🚀 **4 end-to-end products shipped** — an AI-powered campus OS, a real-time chat platform, an e-commerce marketplace and a hotel-booking app
-> - 🧠 **Daily DSA on LeetCode in C++** — Arrays · Strings · Trees · Graphs · DP · Sliding Window
-> - 🔧 **Comfortable across the whole stack** — REST API design · JWT auth · MongoDB schema design · React component architecture · cloud deployment
-> - 🟢 **Actively looking for SDE internships & full-time roles** — let's talk!
->
-> 📄 [Resume](https://www.anshumanprakash.in/) &nbsp;·&nbsp; 📬 [Email](mailto:nakulsrivastava2004@gmail.com) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/anshuman-prakash-7a6008299/) &nbsp;·&nbsp; 🧩 [LeetCode](https://leetcode.com/u/anshumanprakash/) &nbsp;·&nbsp; 🌐 [Portfolio](https://www.anshumanprakash.in/)
+> ### ⚡ Recruiter TL;DR — 30 seconds
+> - 🎓 **Final-year B.Tech, BIT Mesra** (Class of 2027) · available for **SDE internships from Jan 2027** and **full-time SDE / AI / GenAI roles**
+> - 🤖 **Builds production-shaped GenAI systems** — a 7-node **LangGraph** agent over CSV/Excel/MongoDB with **RAG + vector search** on a **local Llama 3**, designed so the LLM *narrates* results and never does the math
+> - 💼 **Software Engineer Intern @ Mojingo** — shipped **12+ REST APIs** with JWT + RBAC and cut API latency **~15%** through MongoDB indexing and query tuning
+> - 🏆 **Amazon HackOn 2026 Semi-Finalist** (CampusFlow) · built **NakedData** for the **NatWest Group "Talk to Data"** hackathon
+> - 🧠 **LeetCode 1711+ (top 14%)** · **500+** DSA problems in C++
+> - 🚀 **Live demos on every flagship project** — click and try them below
 
 ---
 
-## 👨‍💻 About Me
+## 🧭 About Me
 
-```json
-{
-  "name": "anshuman-prakash",
-  "version": "1.0.0-sde.candidate",
-  "description": "Full Stack MERN Developer | Aspiring Software Development Engineer",
-  "author": "Anshuman Prakash <India 🇮🇳>",
-  "main": "src/build-ship-repeat.js",
-  "scripts": {
-    "start": "npm run build && npm run solve && npm run grow",
-    "build": "ship end-to-end MERN products (React ⇄ Express ⇄ MongoDB)",
-    "solve": "leetcode --lang=cpp --daily",
-    "grow":  "prepare for SDE roles → projects + DSA + fundamentals"
-  },
-  "dependencies": {
-    "mongodb": "^7.0.0",
-    "express": "^4.19.0",
-    "react":   "^18.3.0",
-    "node":    "^20.0.0"
-  },
-  "devDependencies": {
-    "coffee":      "*",
-    "curiosity":   "latest",
-    "console.log": "my-debugger-of-choice-and-proud-of-it 😄"
-  },
-  "experience": "3 months — Software Development Intern",
-  "languages":  ["JavaScript", "C++", "Python", "Java"],
-  "keywords":   ["REST API Design", "JWT Auth", "Component Architecture", "Problem Solving"],
-  "license":    "OPEN-TO-SDE-ROLES 🟢"
-}
+```python
+class AnshumanPrakash:
+    role       = "Software Engineer · GenAI & Full-Stack"
+    education  = "B.Tech ECE @ BIT Mesra (2023 – 2027)"
+    experience = ["Software Engineer Intern @ Mojingo (Jan – Mar 2026)"]
+
+    stack = {
+        "genai":    ["LangGraph", "LangChain", "RAG", "Ollama · Llama 3", "Gemini API",
+                     "sentence-transformers", "MongoDB Vector Search"],
+        "backend":  ["Node.js", "Express", "FastAPI", "REST", "JWT", "RBAC", "Socket.IO"],
+        "frontend": ["React", "Vite", "TailwindCSS", "Recharts"],
+        "data":     ["MongoDB", "MySQL", "pandas", "NumPy"],
+        "langs":    ["C++", "Python", "JavaScript"],
+    }
+
+    principles = [
+        "LLMs explain; deterministic code computes.",
+        "Every answer should cite its source.",
+        "If it isn't deployed, it isn't done.",
+    ]
+
+    def now(self):
+        return "Building grounded AI agents and looking for my next SDE / GenAI team 🚀"
 ```
 
-> [!NOTE]
-> **🎯 Goal —** land a high-impact SDE role where I can contribute to scalable systems, ship meaningful features and grow alongside world-class engineers.
+---
 
-<div align="center">
+## 💼 Experience
 
-<img src="https://img.shields.io/badge/%F0%9F%92%BC%203%20months-SDE%20Intern%20experience-7c3aed?style=flat-square" alt="3 months SDE intern experience" />
-<img src="https://img.shields.io/badge/%F0%9F%9A%80%204+-Full--stack%20projects%20shipped-7c3aed?style=flat-square" alt="4+ full-stack projects shipped" />
-<img src="https://img.shields.io/badge/%F0%9F%A7%A0%20DSA-in%20C++%20on%20LeetCode-7c3aed?style=flat-square" alt="DSA in C++ on LeetCode" />
-<img src="https://img.shields.io/badge/%E2%98%81%EF%B8%8F%20Deploys%20to-Vercel%20%C2%B7%20Render%20%C2%B7%20MongoDB%20Atlas-7c3aed?style=flat-square" alt="Deploys to Vercel, Render, MongoDB Atlas" />
+<table>
+<tr>
+<td width="80" align="center">💼</td>
+<td>
 
-</div>
+**Software Engineer Intern** · **Mojingo** · *Remote* · `Jan 2026 – Mar 2026`
+
+- Built **12+ REST APIs** in Node.js + Express with **JWT access/refresh tokens** and **role-based access control** across 2 user roles
+- Reduced average API response time by **~15%** with MongoDB indexes, schema restructuring and faster aggregation pipelines
+- Developed **7+ reusable React components** for responsive dashboards, standardising UI patterns across the app
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🌟 Flagship Projects
+
+### 🔍 NakedData — *Talk to your data, get the truth*
+> **Local-first GenAI analytics assistant** · Built for the **NatWest Group Hackathon — "Talk to Data: Seamless Self-Service Intelligence"**
+
+<p>
+  <a href="https://talk-to-data-8vhl.vercel.app"><img src="https://img.shields.io/badge/▶%20Live%20Demo-Try%20it-22d3ee?style=for-the-badge" alt="Live demo" /></a>
+  <a href="https://github.com/Anshuman-Prakash/NakedData"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github" alt="Source" /></a>
+</p>
+
+Ask plain-English questions over **CSV, multi-sheet Excel or a live MongoDB collection** and get answers that cite their **source file, columns and row count**. No cloud keys, no lock-in, and no made-up numbers.
+
+- 🧩 **7-node LangGraph pipeline** — intent → schema resolution → pandas compute → retrieval → synthesis → chart decision (plus a direct-answer path for general questions)
+- 🕵️ **Zero-hardcoding schema detector** — infers column roles from names and dtypes, so any dataset works out of the box
+- 🧮 **8 composable pandas operations** chained per query: grouped aggregations, time resampling, share analysis, top/bottom-N, period-over-period deltas, correlation, IQR outliers, decomposition
+- 📚 **Grounded RAG** — `all-MiniLM-L6-v2` embeddings in **MongoDB Vector Search**; **Llama 3 via Ollama** only *narrates* pandas results and never does arithmetic
+- 📈 **Auto-charts** (bar / line / pie) when the answer is a ranking or a time series
+
+```mermaid
+flowchart LR
+    Q(["💬 Plain-English question"]) --> I{"🧭 Intent<br/>classifier"}
+    I -- "general" --> D["💡 Direct LLM answer"]
+    I -- "data" --> S["🕵️ Schema<br/>resolution"]
+    S --> P["🧮 pandas engine<br/>8 composable ops"]
+    P --> R["📚 Vector retrieval<br/>MongoDB + MiniLM"]
+    R --> N["🦙 Llama 3 (Ollama)<br/>narrates · cites sources"]
+    N --> C{"📈 Chart?"}
+    C --> A(["✅ Grounded answer<br/>+ citations + chart"])
+    D --> A
+
+    style P stroke:#22d3ee,stroke-width:2px
+    style N stroke:#a78bfa,stroke-width:2px
+    style R stroke:#47a248,stroke-width:2px
+```
+
+<p>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
+<img src="https://img.shields.io/badge/Ollama%20·%20Llama%203-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+<img src="https://img.shields.io/badge/MongoDB%20Vector%20Search-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/sentence--transformers-FF6F00?style=flat-square&logo=huggingface&logoColor=white" alt="sentence-transformers" />
+<img src="https://img.shields.io/badge/React%20·%20Vite-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Recharts-22b5bf?style=flat-square" alt="Recharts" />
+</p>
+
+---
+
+### 🎓 CampusFlow — *An AI operating system for student life*
+> 🏆 **Amazon HackOn 2026 Semi-Finalist**
+
+<p>
+  <a href="https://campus-flow-rnis.vercel.app/"><img src="https://img.shields.io/badge/▶%20Live%20Demo-Try%20it-22d3ee?style=for-the-badge" alt="Live demo" /></a>
+  <a href="https://github.com/Anshuman-Prakash/CampusFlow"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github" alt="Source" /></a>
+</p>
+
+One platform for everything a student juggles: academics, attendance, deadlines, events and placements.
+
+- 🤖 **Gemini-powered assistant** that answers academic, schedule, attendance and placement questions
+- 📄 **Notice intelligence** — pulls dates, deadlines, venues and action items out of uploaded notices
+- 📊 **Attendance analytics** with subject-wise trends and early warnings before you fall short
+- 🗓️ **Smart daily planner** built from your timetable, tasks, goals and deadlines
+- 🎯 **Placement assistant** — eligibility checks, resume support and application tracking
+- 🔐 **Google OAuth + JWT** sessions with personalised onboarding · media stored on **Cloudinary**
+
+<p>
+<img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Google%20OAuth-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google OAuth" />
+<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
+
+---
+
+### 🧰 More things I've shipped
+
+| Project | What it is | Built with | Links |
+|:--|:--|:--|:--:|
+| 💬 **Baatein** | Real-time chat over Socket.IO with JWT-protected rooms, Cloudinary media uploads and interactive Three.js 3D elements | React · Node · Express · MongoDB · Socket.IO · Three.js | [![Demo](https://img.shields.io/badge/Demo-22d3ee?style=flat-square)](https://chat-app-backend-orpin-sigma.vercel.app) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/Anshuman-Prakash/chat-app) |
+| 🛒 **Ecomme** | Full e-commerce store with cart, **Razorpay** checkout, order history and an admin panel | React · Tailwind · Node · Express · MongoDB · Razorpay | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/Anshuman-Prakash/Ecomme) |
+| 🏨 **LoveUrDays** | Resort B&B booking and review platform with separate client and server apps | React · Express · REST | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/Anshuman-Prakash/LoveurDays) |
+| 🪙 **Coinify** | Marketplace for buying and selling antique coins | TypeScript · client/server | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/Anshuman-Prakash/Coinify) |
 
 ---
 
@@ -102,207 +181,119 @@
 
 <table>
   <tr>
-    <td align="center" width="170"><b>⚛️ Frontend</b></td>
-    <td><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,redux,js,html,css&theme=dark" alt="React, Redux, JavaScript, HTML, CSS" /></a></td>
+    <td align="center" width="160"><b>🤖 GenAI / ML</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+      <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+      <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+      <img src="https://img.shields.io/badge/RAG%20·%20Vector%20Search-0e7490?style=for-the-badge" alt="RAG" />
+    </td>
   </tr>
   <tr>
-    <td align="center"><b>🚂 Backend</b></td>
-    <td><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js, Express" /></a></td>
+    <td align="center"><b>⚙️ Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,python&theme=dark" alt="Node.js, Express, FastAPI, Python" /></td>
   </tr>
   <tr>
-    <td align="center"><b>🍃 Database</b></td>
-    <td><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" /></a></td>
+    <td align="center"><b>🎨 Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,vite,tailwind,js,html,css,threejs&theme=dark" alt="React, Vite, Tailwind, JavaScript, HTML, CSS, Three.js" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🗄️ Data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="MongoDB, MySQL" />
+      &nbsp;<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+    </td>
   </tr>
   <tr>
     <td align="center"><b>💬 Languages</b></td>
-    <td><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=js,cpp,python,java&theme=dark" alt="JavaScript, C++, Python, Java" /></a></td>
+    <td><img src="https://skillicons.dev/icons?i=cpp,python,js&theme=dark" alt="C++, Python, JavaScript" /></td>
   </tr>
   <tr>
-    <td align="center"><b>🧰 Tools &amp; Cloud</b></td>
-    <td><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,postman,vscode,linux,aws,vercel&theme=dark" alt="Git, GitHub, Postman, VS Code, Linux, AWS, Vercel" /></a></td>
+    <td align="center"><b>🧰 Tools & Cloud</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,postman,vscode,linux,vercel&theme=dark" alt="Git, GitHub, Postman, VS Code, Linux, Vercel" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>📐 CS Core</b></td>
+    <td>DSA · OOP · Operating Systems · DBMS · Computer Networks · REST API Design · System Design basics</td>
   </tr>
 </table>
 
-<br/>
-
-<img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/React-18+-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-<img src="https://img.shields.io/badge/Node.js-Runtime-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express.js-Framework-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-<img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-<img src="https://img.shields.io/badge/REST-APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs" />
-<img src="https://img.shields.io/badge/JWT-Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT Auth" />
-<img src="https://img.shields.io/badge/C++-DSA-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/Git-Version%20Control-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-
 </div>
 
 ---
 
-## 🚀 Featured Projects
-
-> *Real products, built end-to-end on the MERN stack — designed, coded, deployed.*
+## 🏆 Achievements
 
 <div align="center">
 
-<a href="https://github.com/Anshuman-Prakash/CampusFlow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Anshuman-Prakash&repo=CampusFlow&theme=tokyonight&hide_border=true" alt="CampusFlow" /></a>
-<a href="https://github.com/Anshuman-Prakash/chat-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Anshuman-Prakash&repo=chat-app&theme=tokyonight&hide_border=true" alt="Chat App" /></a>
-
-<a href="https://github.com/Anshuman-Prakash/Ecomme"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Anshuman-Prakash&repo=Ecomme&theme=tokyonight&hide_border=true" alt="Ecomme" /></a>
-<a href="https://github.com/Anshuman-Prakash/LoveurDays"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Anshuman-Prakash&repo=LoveurDays&theme=tokyonight&hide_border=true" alt="LoveUrDays" /></a>
+| | |
+|:--:|:--|
+| 🥇 | **Amazon HackOn 2026 — Semi-Finalist** · among the top teams nationwide with CampusFlow |
+| 🏦 | **NatWest Group Hackathon** · built NakedData for the "Talk to Data" self-service intelligence challenge |
+| 🧠 | **LeetCode 1711+** · top **14%** globally · **500+** DSA problems solved in C++ |
+| 🎓 | **GP Birla & regional merit scholarships**, awarded twice for academic excellence |
+| ⚓ | **Shortlisted for the SSB interview — Indian Navy** |
 
 </div>
 
-<br/>
-
-<!-- 💡 Recruiters click "Live Demo" first — add a deployed link in the Links column when available. -->
-
-| Project | What it does | Built with | Links |
-|:--|:--|:--|:--:|
-| 🎓 **CampusFlow** | *"A student's own OS"* — an AI-powered productivity hub for campus life, with Gemini AI at its core | Gemini AI · React · Node · Express · MongoDB | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/Anshuman-Prakash/CampusFlow) |
-| 💬 **Chat App** | Real-time chat platform for instant messaging | React · Node · Express · MongoDB | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/Anshuman-Prakash/chat-app) |
-| 🛒 **Ecomme** | Online marketplace where users can buy and sell, secured with JWT authentication | React · Node · MongoDB · JWT Auth | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/Anshuman-Prakash/Ecomme) |
-| 🏨 **LoveUrDays** | Hotel-booking platform — discover and book stays through a clean REST backend | React · Express · REST API | [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/Anshuman-Prakash/LoveurDays) |
-
 ---
 
-## 🏗️ How I Build
-
-Every project follows the same proven architecture — a React front end talking to an Express REST API, backed by MongoDB, secured with JWT and deployed to the cloud:
-
-```mermaid
-flowchart LR
-    U(["👤 User"]) --> FE["⚛️ React + Redux / Context API<br/>Responsive, component-driven UI"]
-    FE -- "REST · JSON" --> API["🚂 Node.js + Express<br/>Routing · Middleware · Error handling"]
-    API -- "Mongoose ODM" --> DB[("🍃 MongoDB Atlas<br/>Schema design · Indexing")]
-    API --> AUTH{"🔐 JWT Auth"}
-    AUTH -- "Protected routes" --> FE
-    FE -. "deploy" .-> V["▲ Vercel"]
-    API -. "deploy" .-> R["☁️ Render / Railway"]
-
-    style FE stroke:#61dafb,stroke-width:2px
-    style API stroke:#8cc84b,stroke-width:2px
-    style DB stroke:#47a248,stroke-width:2px
-    style AUTH stroke:#a78bfa,stroke-width:2px
-```
-
-<details>
-<summary><b>🧾 My engineering checklist for every project</b></summary>
-
-<br/>
-
-- **Frontend** — React with Redux / Context API for state, reusable components, fully responsive layouts
-- **Backend** — Node.js + Express REST APIs with structured routing, middleware and centralised error handling
-- **Database** — MongoDB + Mongoose ODM: thoughtful schema design, validation and indexing
-- **Auth & Security** — JWT-based authentication with protected routes
-- **Deployment** — Vercel (frontend) · Render / Railway (backend) · MongoDB Atlas (database)
-- **Workflow** — Git for version control, Postman for API testing
-
-</details>
-
----
-
-## 🧠 DSA & Problem Solving
+## 🧠 Problem Solving
 
 <div align="center">
 
 <a href="https://leetcode.com/u/anshumanprakash/">
-  <img src="https://leetcard.jacoblin.cool/anshumanprakash?theme=dark&font=Karma&ext=heatmap&border=1&radius=10&animation=true" alt="LeetCode stats" />
+  <img src="https://leetcard.jacoblin.cool/anshumanprakash?theme=dark&font=JetBrains%20Mono&ext=contest&border=0&radius=12&animation=true" alt="LeetCode stats" />
 </a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Arrays-7c3aed?style=flat-square" alt="Arrays" />
-<img src="https://img.shields.io/badge/Strings-7c3aed?style=flat-square" alt="Strings" />
-<img src="https://img.shields.io/badge/Trees-7c3aed?style=flat-square" alt="Trees" />
-<img src="https://img.shields.io/badge/Graphs-7c3aed?style=flat-square" alt="Graphs" />
-<img src="https://img.shields.io/badge/Dynamic%20Programming-7c3aed?style=flat-square" alt="Dynamic Programming" />
-<img src="https://img.shields.io/badge/Sliding%20Window-7c3aed?style=flat-square" alt="Sliding Window" />
-
-</div>
-
-> 💡 Solving in **C++** — focused on recognising patterns, not memorising problems, across Arrays, Strings, Trees, Graphs, DP and Sliding Window.
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=anshuman-prakash&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" height="170" alt="GitHub stats" />
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshuman-prakash&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Top languages" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=anshuman-prakash&theme=tokyonight&hide_border=true&stroke=A78BFA&ring=A78BFA&fire=FF6B6B&currStreakLabel=A78BFA" alt="GitHub streak" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anshuman-prakash&theme=tokyo-night&hide_border=true&area=true&color=A78BFA&line=7C3AED&point=ffffff" alt="Contribution graph" />
-
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=anshuman-prakash&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=10" alt="GitHub trophies" />
-</div>
-
----
-
-<!-- ░░ 🐍 Contribution snake — OPTIONAL, but one of the most eye-catching things on GitHub ░░
-     1. Add the provided snake.yml at  .github/workflows/snake.yml  in this repo.
-     2. Repo Settings → Actions → General → Workflow permissions → "Read and write permissions".
-     3. Actions tab → run "Generate contribution snake" once, then uncomment the block below.
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anshuman-prakash/anshuman-prakash/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anshuman-prakash/anshuman-prakash/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/anshuman-prakash/anshuman-prakash/output/github-snake.svg" />
-  </picture>
-</div>
-
--->
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/anshuman-prakash-7a6008299/"><img src="https://img.shields.io/badge/LinkedIn-Anshuman%20Prakash-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-&nbsp;
-<a href="https://github.com/anshuman-prakash"><img src="https://img.shields.io/badge/GitHub-anshuman--prakash-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-&nbsp;
-<a href="mailto:nakulsrivastava2004@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20out-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-&nbsp;
-<a href="https://x.com/AnshumanPrksh"><img src="https://img.shields.io/badge/X-%40AnshumanPrksh-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-&nbsp;
-<a href="https://leetcode.com/u/anshumanprakash/"><img src="https://img.shields.io/badge/LeetCode-anshumanprakash-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-&nbsp;
-<a href="https://www.anshumanprakash.in/"><img src="https://img.shields.io/badge/Portfolio-anshumanprakash.in-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-
-<br/><br/>
-
-> 💼 *Open to SDE internships and full-time roles. If you're building something ambitious and need someone who ships — let's talk.*
 
 <br/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote of the day" />
+<img src="https://img.shields.io/badge/Arrays-4f46e5?style=flat-square" alt="Arrays" />
+<img src="https://img.shields.io/badge/Strings-4f46e5?style=flat-square" alt="Strings" />
+<img src="https://img.shields.io/badge/Trees-4f46e5?style=flat-square" alt="Trees" />
+<img src="https://img.shields.io/badge/Graphs-4f46e5?style=flat-square" alt="Graphs" />
+<img src="https://img.shields.io/badge/Dynamic%20Programming-4f46e5?style=flat-square" alt="Dynamic Programming" />
+<img src="https://img.shields.io/badge/Binary%20Search-4f46e5?style=flat-square" alt="Binary Search" />
+<img src="https://img.shields.io/badge/Sliding%20Window-4f46e5?style=flat-square" alt="Sliding Window" />
 
 </div>
 
 ---
 
+## 📊 GitHub at a Glance
+
 <div align="center">
 
-<!-- ░░ Footer wave ░░ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" alt="footer" />
+<img src="https://github-readme-stats.vercel.app/api?username=Anshuman-Prakash&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true&custom_title=GitHub%20Stats" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anshuman-Prakash&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&hide=jupyter%20notebook,scss" height="165" alt="Top languages" />
 
-<sub>⭐ Found something useful? A star on my repos goes a long way — thank you! ⭐</sub>
+<img src="https://streak-stats.demolab.com?user=Anshuman-Prakash&theme=tokyonight&hide_border=true&ring=22D3EE&fire=F472B6&currStreakLabel=22D3EE" alt="GitHub streak" />
+
+</div>
+
+---
+
+## 🤝 Let's Build Something
+
+<div align="center">
+
+**Hiring for SDE, AI or GenAI?** I ship end to end, from the API and the agent to the UI and the deploy.<br/>
+Available for **internships from Jan 2027** and **full-time roles** · Based in India 🇮🇳 · Open to remote and relocation
+
+<br/>
+
+<a href="mailto:nakulsrivastava2004@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20talk-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/anshuman-prakash-7a6008299/"><img src="https://img.shields.io/badge/LinkedIn-Anshuman%20Prakash-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.anshumanprakash.in/"><img src="https://img.shields.io/badge/Portfolio-anshumanprakash.in-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://x.com/AnshumanPrksh"><img src="https://img.shields.io/badge/X-@AnshumanPrksh-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://leetcode.com/u/anshumanprakash/"><img src="https://img.shields.io/badge/LeetCode-anshumanprakash-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+
+<br/><br/>
+
+<img width="100%" src="./assets/footer.svg" alt="" />
+
+<sub>⭐ If something here helped you, a star on the repo is much appreciated.</sub>
 
 </div>
