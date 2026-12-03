@@ -11,12 +11,12 @@
 
 <img width="100%" src="./assets/banner.svg" alt="Anshuman Prakash — Software Engineer, GenAI and Full-Stack Builder" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=760&height=56&lines=37+PRs+merged+into+Elastic%2C+Microsoft%2C+Google+Cloud+%26+more+%F0%9F%8C%8D;I+build+LLM+agents+that+don't+hallucinate+numbers+%F0%9F%A7%A0;LangGraph+%C2%B7+RAG+%C2%B7+Vector+Search+%C2%B7+Local+LLMs+%F0%9F%A4%96;Full-stack+APIs+in+Node%2C+Express+%26+FastAPI+%E2%9A%99%EF%B8%8F;Amazon+HackOn+2026+Semi-Finalist+%F0%9F%8F%86;LeetCode+1711%2B+%C2%B7+500%2B+problems+in+C%2B%2B+%F0%9F%92%A1;Open+to+SDE+%2F+AI+%2F+GenAI+roles+from+Jan+2027+%F0%9F%9A%80" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=760&height=56&lines=93+PRs+merged+into+Elastic%2C+AWS+Labs%2C+Microsoft+%26+more+%F0%9F%8C%8D;I+build+LLM+agents+that+don't+hallucinate+numbers+%F0%9F%A7%A0;LangGraph+%C2%B7+RAG+%C2%B7+Vector+Search+%C2%B7+Local+LLMs+%F0%9F%A4%96;Full-stack+APIs+in+Node%2C+Express+%26+FastAPI+%E2%9A%99%EF%B8%8F;Amazon+HackOn+2026+Semi-Finalist+%F0%9F%8F%86;LeetCode+1711%2B+%C2%B7+500%2B+problems+in+C%2B%2B+%F0%9F%92%A1;Open+to+SDE+%2F+AI+%2F+GenAI+roles+from+Jan+2027+%F0%9F%9A%80" alt="Typing animation" />
 
 <p>
   <img src="https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20Work-SDE%20%C2%B7%20AI%20%C2%B7%20GenAI-16a34a?style=for-the-badge" alt="Open to work" />
   <img src="https://img.shields.io/badge/Available-Jan%202027-0e7490?style=for-the-badge" alt="Available from January 2027" />
-  <a href="#-open-source-contributions"><img src="https://img.shields.io/badge/Open%20Source-37%20merged%20PRs-f59e0b?style=for-the-badge&logo=git&logoColor=white" alt="37 merged open source PRs" /></a>
+  <a href="#-open-source-contributions"><img src="https://img.shields.io/badge/Open%20Source-93%20merged%20PRs-f59e0b?style=for-the-badge&logo=git&logoColor=white" alt="93 merged open source PRs" /></a>
 </p>
 
 <p>
@@ -32,7 +32,7 @@
 
 > [!IMPORTANT]
 > ### ⚡ Recruiter TL;DR — 30 seconds
-> - 🌍 **37 pull requests merged upstream in one month** — into **Elastic** (Beats, Elastic Agent, EUI), **Microsoft** (Agent Framework, HVE Core), **Google Cloud** (k8s-aibom), **AWS Labs**, **Temporal** and **Kiwix**. Bug fixes in Rust and Python, React performance work, scraper features, and a long tail of docs cleanup. [Every PR is linked below ↓](#-open-source-contributions)
+> - 🌍 **93 pull requests merged upstream** — into **Elastic** (Beats, Elastic Agent, EUI), **AWS Labs** (Visual Asset Management System, GraphRAG Toolkit), **Microsoft** (HVE Core, Agent Framework), **Google Cloud** (k8s-aibom), **Temporal** and **Kiwix**. Bug fixes in Python, TypeScript and Rust, React performance and accessibility work, scraper features, and a long tail of docs cleanup. [Every PR is linked below ↓](#-open-source-contributions)
 > - 🎓 **Final-year B.Tech, BIT Mesra** (Class of 2027) · available for **SDE internships from Jan 2027** and **full-time SDE / AI / GenAI roles**
 > - 🤖 **Builds production-shaped GenAI systems** — a 7-node **LangGraph** agent over CSV/Excel/MongoDB with **RAG + vector search** on a **local Llama 3**, designed so the LLM *narrates* results and never does the math
 > - 💼 **Software Engineer Intern @ Mojingo** — shipped **12+ REST APIs** with JWT + RBAC and cut API latency **~15%** through MongoDB indexing and query tuning
@@ -51,10 +51,9 @@ class AnshumanPrakash:
     experience = ["Software Engineer Intern @ Mojingo (Jan – Mar 2026)"]
 
     open_source = {
-        "merged_prs": 37,
+        "merged_prs": 93,
         "orgs":       ["Elastic", "Microsoft", "Google Cloud", "AWS Labs", "Temporal", "Kiwix"],
         "languages":  ["Rust", "Python", "TypeScript/React", "Go", "YAML", "Markdown"],
-        "window":     "Oct 2026",
     }
 
     stack = {
@@ -81,14 +80,14 @@ class AnshumanPrakash:
 
 ## 🌍 Open Source Contributions
 
-> **37 merged PRs · 9 repositories · 6 organisations · all in October 2026** — every one reviewed and approved by the project's own maintainers. Click any PR to read the diff and the review thread.
+> **93 merged PRs · 10 repositories · 6 organisations** — every one reviewed and approved by the project's own maintainers. Click any PR to read the diff and the review thread.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Elastic-21%20PRs-005571?style=for-the-badge&logo=elastic&logoColor=white" alt="Elastic — 21 PRs" />
-<img src="https://img.shields.io/badge/Microsoft-7%20PRs-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft — 7 PRs" />
+<img src="https://img.shields.io/badge/Elastic-36%20PRs-005571?style=for-the-badge&logo=elastic&logoColor=white" alt="Elastic — 36 PRs" />
+<img src="https://img.shields.io/badge/AWS%20Labs-28%20PRs-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Labs — 28 PRs" />
+<img src="https://img.shields.io/badge/Microsoft-21%20PRs-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft — 21 PRs" />
 <img src="https://img.shields.io/badge/Google%20Cloud-6%20PRs-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud — 6 PRs" />
-<img src="https://img.shields.io/badge/AWS%20Labs-1%20PR-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Labs — 1 PR" />
 <img src="https://img.shields.io/badge/Temporal-1%20PR-000000?style=for-the-badge&logo=temporal&logoColor=white" alt="Temporal — 1 PR" />
 <img src="https://img.shields.io/badge/Kiwix-1%20PR-111827?style=for-the-badge" alt="Kiwix — 1 PR" />
 
@@ -101,27 +100,44 @@ class AnshumanPrakash:
 | <img src="https://img.shields.io/badge/-Temporal-000000?style=flat-square&logo=temporal&logoColor=white" alt="Temporal" /> | `temporalio/sdk-rust` | Fixed a leak in the Rust SDK core: activity cancellation tokens are now removed once the activity finishes instead of accumulating for the life of the worker | 🐛 Bug fix · Rust | [#1677](https://github.com/temporalio/sdk-rust/pull/1677) |
 | <img src="https://img.shields.io/badge/-Microsoft-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft" /> | `microsoft/agent-framework` | MCP prompt catalog is now *replaced* on refresh rather than merged, so removed prompts no longer linger as stale entries | 🐛 Bug fix · Python | [#9121](https://github.com/microsoft/agent-framework/pull/9121) |
 | <img src="https://img.shields.io/badge/-AWS%20Labs-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Labs" /> | `awslabs/graphrag-toolkit` | `--prev-stack` deletion now blocks on the CloudFormation waiter instead of racing ahead while the old stack is still being torn down | 🐛 Bug fix · Python | [#629](https://github.com/awslabs/graphrag-toolkit/pull/629) |
-| <img src="https://img.shields.io/badge/-Elastic-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic" /> | `elastic/eui` | Memoized Emotion styles in `EuiPagination` so they are not recomputed on every render | ⚡ Perf · React / TS | [#10186](https://github.com/elastic/eui/pull/10186) |
-| <img src="https://img.shields.io/badge/-Elastic-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic" /> | `elastic/eui` | Same treatment for `EuiFormControlLayout` icon styles — one of the most-rendered primitives in Kibana | ⚡ Perf · React / TS | [#10184](https://github.com/elastic/eui/pull/10184) |
+| <img src="https://img.shields.io/badge/-AWS%20Labs-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Labs" /> | `awslabs/visual-asset-management-system` | An asset archive now **fails** when its files could not be archived in S3, instead of reporting success; a permanent delete of an asset that does not exist answers 404 | 🐛 Bug fix · Backend | [#2223](https://github.com/awslabs/visual-asset-management-system/pull/2223) [#2003](https://github.com/awslabs/visual-asset-management-system/pull/2003) |
+| <img src="https://img.shields.io/badge/-AWS%20Labs-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Labs" /> | `awslabs/visual-asset-management-system` | The GenAI 3D-labeling pipeline's Bedrock grant now covers cross-Region inference profiles | 🐛 Bug fix · Pipelines | [#1410](https://github.com/awslabs/visual-asset-management-system/pull/1410) |
+| <img src="https://img.shields.io/badge/-AWS%20Labs-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Labs" /> | `awslabs/visual-asset-management-system` | CLI fixes: an authorizer 403 on the version check is reported as a refusal rather than an outage, Ctrl+C cancels the login prompt, and `glbassetcombine` keeps its reported output while cleaning its whole temp folder | 🐛 Bug fix · CLI | [#1409](https://github.com/awslabs/visual-asset-management-system/pull/1409) [#2000](https://github.com/awslabs/visual-asset-management-system/pull/2000) [#1408](https://github.com/awslabs/visual-asset-management-system/pull/1408) |
+| <img src="https://img.shields.io/badge/-AWS%20Labs-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Labs" /> | `awslabs/visual-asset-management-system` | Web client fixes: an accessible name for the API-key date picker's calendar button, list semantics dropped from the home-page carousel, and the file-list load stopped when the file manager unmounts | 🐛 Bug fix · React / TS | [#1317](https://github.com/awslabs/visual-asset-management-system/pull/1317) [#1241](https://github.com/awslabs/visual-asset-management-system/pull/1241) [#2228](https://github.com/awslabs/visual-asset-management-system/pull/2228) |
+| <img src="https://img.shields.io/badge/-Microsoft-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft" /> | `microsoft/hve-core` | Gated the installer skill's destructive rollback behind an explicit approval checkpoint | 🐛 Bug fix | [#3331](https://github.com/microsoft/hve-core/pull/3331) |
+| <img src="https://img.shields.io/badge/-Elastic-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic" /> | `elastic/eui` | Memoized Emotion styles in `EuiFormControlLayout`, `EuiPagination`, `EuiSteps` and `EuiTimeline` so they are not recomputed on every render | ⚡ Perf · React / TS | [#10184](https://github.com/elastic/eui/pull/10184) [#10186](https://github.com/elastic/eui/pull/10186) [#10187](https://github.com/elastic/eui/pull/10187) [#10188](https://github.com/elastic/eui/pull/10188) |
 | <img src="https://img.shields.io/badge/-Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" /> | `GoogleCloudPlatform/k8s-aibom` | Extended the AI-BOM scraper to detect **6 new inference images**: vLLM CPU (ECR), ROCm vLLM, NVIDIA TensorRT-LLM, LocalAI, Speaches and faster-whisper-server | ✨ Feature · 6 PRs | [#142](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/142) [#141](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/141) [#179](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/179) [#180](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/180) [#181](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/181) [#140](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/140) |
 | <img src="https://img.shields.io/badge/-Elastic-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic" /> | `elastic/beats` | Corrected Palo Alto Networks `repeatcnt` / `connect_method` field definitions that ship into the Elastic reference docs and Kibana field browser | 📝 Fields / Docs | [#54195](https://github.com/elastic/beats/pull/54195) |
 | <img src="https://img.shields.io/badge/-Elastic-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic" /> | `elastic/beats` | Fixed the Kafka output docs to state that `password` also requires `username` — a config gotcha that was silently tripping users | 📝 Docs | [#53848](https://github.com/elastic/beats/pull/53848) |
 | <img src="https://img.shields.io/badge/-Kiwix-111827?style=flat-square" alt="Kiwix" /> | `kiwix/kiwix-android` | Rephrased the Wi-Fi hotspot book-selection UI text (closes #5208) for the offline-Wikipedia Android app | 🎨 UX copy · Android | [#5209](https://github.com/kiwix/kiwix-android/pull/5209) |
 
 <details>
-<summary><b>📜 All 37 merged PRs — expand</b></summary>
+<summary><b>📜 All 93 merged PRs — expand</b></summary>
 <br/>
 
-**Elastic · `elastic/beats` (11)**
+**Elastic · `elastic/beats` (24)**
+- [#54555](https://github.com/elastic/beats/pull/54555) — Fix "specify and additional path" in the config comment templates
+- [#54461](https://github.com/elastic/beats/pull/54461) — Fix wording in obs-signals module docs, fields and error text
+- [#54459](https://github.com/elastic/beats/pull/54459) — Fix typos and grammar in the reference config comments
+- [#54457](https://github.com/elastic/beats/pull/54457) — Fix malformed error messages, CLI help text and docs in the data plane
+- [#54456](https://github.com/elastic/beats/pull/54456) — Fix wording in security integration fields, docs and error text
+- [#54455](https://github.com/elastic/beats/pull/54455) — docs: fix wording and grammar across the reference and extend docs
+- [#54335](https://github.com/elastic/beats/pull/54335) — docs: document BEATS_OTEL_TRACES_DISABLE for the CEL input
+- [#54316](https://github.com/elastic/beats/pull/54316) — Fix article and double spaces in GCP, Istio and IIS field text
 - [#54195](https://github.com/elastic/beats/pull/54195) — Fix PANW `repeatcnt` and `connect_method` field descriptions
 - [#54194](https://github.com/elastic/beats/pull/54194) — Sync the Mergify labels-copier workflow doc with the actual workflow
+- [#54121](https://github.com/elastic/beats/pull/54121) — Fix EC2 autodiscover Listener wording and truncated ELB description
 - [#54120](https://github.com/elastic/beats/pull/54120) — Fix "Licenced", signature message and "A integer" field text
+- [#54078](https://github.com/elastic/beats/pull/54078) — docs: fix grammar in the journald input and testing environments docs
 - [#54077](https://github.com/elastic/beats/pull/54077) — Stop pinning a stale Go version in the contributor setup guide
 - [#54048](https://github.com/elastic/beats/pull/54048) — Fix "Default to be" grammar and two related text defects
+- [#54047](https://github.com/elastic/beats/pull/54047) — docs: document Elastic Agent tag injection in the tags option
 - [#54046](https://github.com/elastic/beats/pull/54046) — Fix Google Workspace field typo and CometD retry log text
+- [#54045](https://github.com/elastic/beats/pull/54045) — docs: fix DaemonSet and gcloud CLI spelling in Metricbeat k8s README
 - [#54044](https://github.com/elastic/beats/pull/54044) — Fix grammar and sentence spacing in reference docs
 - [#53902](https://github.com/elastic/beats/pull/53902) — Fix Redis `info` field description typos
 - [#53900](https://github.com/elastic/beats/pull/53900) — Fix IBM MQ and Salesforce field description text
+- [#53898](https://github.com/elastic/beats/pull/53898) — Fix typos and grammar in Jolokia fields, osquery, filestream and GCP text
 - [#53848](https://github.com/elastic/beats/pull/53848) — State that Kafka output `password` also requires `username`
 - [#53846](https://github.com/elastic/beats/pull/53846) — Fix grammar in Filebeat GCS, Azure Blob Storage and multiline docs
 
@@ -135,20 +151,68 @@ class AnshumanPrakash:
 - [#17400](https://github.com/elastic/elastic-agent/pull/17400) — Fix spelling in release notes, changelog entries and kustomize README
 - [#17296](https://github.com/elastic/elastic-agent/pull/17296) — Fix typos and grammar in runtime errors, enroll help and docs
 
-**Elastic · `elastic/eui` (2)**
+**Elastic · `elastic/eui` (4)**
+- [#10188](https://github.com/elastic/eui/pull/10188) — [EuiTimeline] Memoize styles
+- [#10187](https://github.com/elastic/eui/pull/10187) — [EuiSteps] Memoize styles
 - [#10186](https://github.com/elastic/eui/pull/10186) — `[EuiPagination]` Memoize styles
 - [#10184](https://github.com/elastic/eui/pull/10184) — `[EuiFormControlLayout]` Memoize icon styles
 
-**Microsoft · `microsoft/agent-framework` (1)**
-- [#9121](https://github.com/microsoft/agent-framework/pull/9121) — Python: Replace MCP prompt catalog on refresh
+**AWS Labs · `awslabs/visual-asset-management-system` (27)**
+- [#2228](https://github.com/awslabs/visual-asset-management-system/pull/2228) — fix(web): stop the file list load when the file manager unmounts
+- [#2227](https://github.com/awslabs/visual-asset-management-system/pull/2227) — fix(tests): give the metadata handlers.auth stub the authMethod names
+- [#2223](https://github.com/awslabs/visual-asset-management-system/pull/2223) — fix(assets): fail an archive whose files could not be archived in S3
+- [#2222](https://github.com/awslabs/visual-asset-management-system/pull/2222) — fix(cli): take the asset-version comment from --comment or --json-input
+- [#2221](https://github.com/awslabs/visual-asset-management-system/pull/2221) — docs(permissions): stop the database-user template promising workflow creation
+- [#2220](https://github.com/awslabs/visual-asset-management-system/pull/2220) — fix(assets): report a missing database on create with the prefix once
+- [#2003](https://github.com/awslabs/visual-asset-management-system/pull/2003) — fix(backend): answer 404 for a permanent delete of an asset that does not exist
+- [#2000](https://github.com/awslabs/visual-asset-management-system/pull/2000) — fix(cli): cancel the login on Ctrl+C or end of input at the version-mismatch prompt
+- [#1410](https://github.com/awslabs/visual-asset-management-system/pull/1410) — fix(pipelines): cover cross-Region inference profiles in the GenAI 3D labeling Bedrock grant
+- [#1409](https://github.com/awslabs/visual-asset-management-system/pull/1409) — fix(cli): report an authorizer 403 on the version check as a refusal, not an outage
+- [#1408](https://github.com/awslabs/visual-asset-management-system/pull/1408) — fix(cli): keep the output glbassetcombine reports and remove its whole temp folder
+- [#1321](https://github.com/awslabs/visual-asset-management-system/pull/1321) — fix(backend): log a 4xx validation error at WARNING
+- [#1320](https://github.com/awslabs/visual-asset-management-system/pull/1320) — fix(web): reload the asset header after a change on the Versions tab
+- [#1319](https://github.com/awslabs/visual-asset-management-system/pull/1319) — fix(infra): exit non-zero from the reindex utility when the reindexer reports failures
+- [#1318](https://github.com/awslabs/visual-asset-management-system/pull/1318) — fix(web): keep a readable value column in the metadata table
+- [#1317](https://github.com/awslabs/visual-asset-management-system/pull/1317) — fix(web): name the API key expiration date picker's calendar button
+- [#1242](https://github.com/awslabs/visual-asset-management-system/pull/1242) — fix(web): give the Versions table's Actions column a minimum width
+- [#1241](https://github.com/awslabs/visual-asset-management-system/pull/1241) — fix(web): drop list semantics from the home-page carousel
+- [#1240](https://github.com/awslabs/visual-asset-management-system/pull/1240) — fix(pipelines): name the input file in an extraction failure
+- [#1239](https://github.com/awslabs/visual-asset-management-system/pull/1239) — fix(web): name the asset in the upload page's alerts
+- [#1238](https://github.com/awslabs/visual-asset-management-system/pull/1238) — fix(tests): pin the listing start date in the exclusion test
+- [#1226](https://github.com/awslabs/visual-asset-management-system/pull/1226) — docs: put the Robotics Data Viewer note under its own 2.7.0 bullet
+- [#1225](https://github.com/awslabs/visual-asset-management-system/pull/1225) — docs(uninstall): drop REST API access from the named log group list
+- [#1173](https://github.com/awslabs/visual-asset-management-system/pull/1173) — docs: say that extension patterns do not apply to container selections
+- [#1172](https://github.com/awslabs/visual-asset-management-system/pull/1172) — fix(docs): correct the SSM prefix comments and the MCP tier table
+- [#1171](https://github.com/awslabs/visual-asset-management-system/pull/1171) — fix(cli): name inline_controlled_list in metadata-schema create help
+- [#1170](https://github.com/awslabs/visual-asset-management-system/pull/1170) — fix(docs): list both state machine log group spellings in the uninstall guide
 
-**Microsoft · `microsoft/hve-core` (6)**
+**AWS Labs · `awslabs/graphrag-toolkit` (1)**
+- [#629](https://github.com/awslabs/graphrag-toolkit/pull/629) — Use the CloudFormation waiter for `--prev-stack` deletion
+
+**Microsoft · `microsoft/hve-core` (20)**
+- [#3392](https://github.com/microsoft/hve-core/pull/3392) — docs(getting-started): say where the Accessibility Planner writes its backlog
+- [#3391](https://github.com/microsoft/hve-core/pull/3391) — fix(gitlab): route the parse_fields fuzz seeds to parse_fields
+- [#3387](https://github.com/microsoft/hve-core/pull/3387) — docs(vex): correct the gate regex and exit codes in the security model
+- [#3386](https://github.com/microsoft/hve-core/pull/3386) — docs(security-planning): refresh the fixture, template-profile and review docs
+- [#3385](https://github.com/microsoft/hve-core/pull/3385) — docs(skills): refresh the fuzz corpus READMEs and fix two architecture-diagrams seeds
+- [#3366](https://github.com/microsoft/hve-core/pull/3366) — docs(instructions): describe the real sidebar structure in docusaurus-edits
+- [#3364](https://github.com/microsoft/hve-core/pull/3364) — docs(security-planning): list the shipped scripts and references, and correct the harness modes
+- [#3340](https://github.com/microsoft/hve-core/pull/3340) — docs: refresh ms.date on the accessibility runbook and the asset-doc template
+- [#3339](https://github.com/microsoft/hve-core/pull/3339) — docs(backlog): refresh ms.date on the five remaining stale backlog docs
+- [#3338](https://github.com/microsoft/hve-core/pull/3338) — docs(backlog): correct the triage and execution output directories
+- [#3337](https://github.com/microsoft/hve-core/pull/3337) — docs(threat-models): refresh ms.date and document the full state vocabulary
+- [#3331](https://github.com/microsoft/hve-core/pull/3331) — fix(skills): gate destructive installer rollback behind an approval checkpoint
+- [#3330](https://github.com/microsoft/hve-core/pull/3330) — docs: refresh the 11 stale documentation files flagged on 2026-11-02
+- [#3321](https://github.com/microsoft/hve-core/pull/3321) — docs(contributing): refresh documentation-maintenance and complete its config table
 - [#3277](https://github.com/microsoft/hve-core/pull/3277) — docs(adr-author): update stale `ms.date` in lineage-rules.md
 - [#3276](https://github.com/microsoft/hve-core/pull/3276) — docs(announcements): update stale `ms.date` in feed-two-birds-with-one-scone.md
 - [#3275](https://github.com/microsoft/hve-core/pull/3275) — docs(getting-started): update stale `ms.date` in first-research.md
 - [#3274](https://github.com/microsoft/hve-core/pull/3274) — docs(getting-started): update stale `ms.date` in first-interaction.md
 - [#3262](https://github.com/microsoft/hve-core/pull/3262) — docs(adr): update stale `ms.date` in 0006-adopt-layered-accessibility-ci-gate.md
 - [#3261](https://github.com/microsoft/hve-core/pull/3261) — docs(customization): update stale `ms.date` in instructions.md
+
+**Microsoft · `microsoft/agent-framework` (1)**
+- [#9121](https://github.com/microsoft/agent-framework/pull/9121) — Python: Replace MCP prompt catalog on refresh
 
 **Google Cloud · `GoogleCloudPlatform/k8s-aibom` (6)**
 - [#181](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/181) — scraper: detect LocalAI images on Docker Hub and Quay
@@ -157,9 +221,6 @@ class AnshumanPrakash:
 - [#142](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/142) — scraper: detect vLLM CPU release image on vLLM's public ECR alias
 - [#141](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/141) — scraper: detect `rocm/vllm` AMD ROCm vLLM images
 - [#140](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/140) — scraper: detect `fedirz/faster-whisper-server` speech-to-text server
-
-**AWS Labs · `awslabs/graphrag-toolkit` (1)**
-- [#629](https://github.com/awslabs/graphrag-toolkit/pull/629) — Use the CloudFormation waiter for `--prev-stack` deletion
 
 **Temporal · `temporalio/sdk-rust` (1)**
 - [#1677](https://github.com/temporalio/sdk-rust/pull/1677) — Remove activity cancel tokens once the activity finishes
@@ -175,9 +236,9 @@ class AnshumanPrakash:
 
 **How I contribute**
 - 🔍 I read before I write — each fix starts from a reproduced issue, a stale doc that disagrees with the code, or a hot render path that profiling flags
-- 🧭 Breadth by design — Rust, Python, TypeScript/React and Go across six organisations in a month, to prove I can land changes in a codebase I have never seen before
+- 🧭 Breadth by design — Rust, Python, TypeScript/React and Go across six organisations, to prove I can land changes in a codebase I have never seen before
 - 💬 I follow each project's contribution guide and iterate on review feedback until maintainers are satisfied, not just until CI is green
-- 📈 Now going deeper on **Elastic** and **k8s-aibom**, where I have become a repeat contributor
+- 📈 Now going deeper on **Elastic Beats**, **AWS Labs' Visual Asset Management System** and **Microsoft HVE Core**, where I have become a repeat contributor
 
 ---
 
@@ -202,10 +263,11 @@ class AnshumanPrakash:
 
 **Open Source Contributor** · **Elastic · Microsoft · Google Cloud · AWS Labs · Temporal · Kiwix** · *Remote* · `Oct 2026 – present`
 
-- **37 merged pull requests** across **9 repositories**, each reviewed and approved by upstream maintainers
+- **93 merged pull requests** across **10 repositories**, each reviewed and approved by upstream maintainers
 - Fixed a resource leak in **Temporal's Rust SDK**, a stale-state bug in **Microsoft Agent Framework** (Python), and a CloudFormation race in **AWS GraphRAG Toolkit**
+- Landed **27 PRs in AWS Labs' Visual Asset Management System** — backend, CLI, pipeline and React web-client fixes plus docs corrections
 - Memoized component styles in **Elastic EUI** (React) and extended **Google Cloud's k8s-aibom** scraper to detect six new AI inference images
-- Cleaned up field definitions, CLI messages and reference docs across **Elastic Beats** and **Elastic Agent** — the text that ships to every user of those products
+- Cleaned up field definitions, CLI messages and reference docs across **Elastic Beats**, **Elastic Agent** and **Microsoft HVE Core** — the text that ships to every user of those products
 - Worked asynchronously with distributed maintainer teams through code review — [full list ↑](#-open-source-contributions)
 
 </td>
@@ -358,7 +420,7 @@ One platform for everything a student juggles: academics, attendance, deadlines,
 
 | | |
 |:--:|:--|
-| 🌍 | **37 merged open source PRs in one month** across Elastic, Microsoft, Google Cloud, AWS Labs, Temporal and Kiwix |
+| 🌍 | **93 merged open source PRs** across Elastic, AWS Labs, Microsoft, Google Cloud, Temporal and Kiwix |
 | 🥇 | **Amazon HackOn 2026 — Semi-Finalist** · among the top teams nationwide with CampusFlow |
 | 🏦 | **NatWest Group Hackathon** · built NakedData for the "Talk to Data" self-service intelligence challenge |
 | 🧠 | **LeetCode 1711+** · top **14%** globally · **500+** DSA problems solved in C++ |
