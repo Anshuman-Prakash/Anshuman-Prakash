@@ -11,12 +11,12 @@
 
 <img width="100%" src="./assets/banner.svg" alt="Anshuman Prakash — Software Engineer, GenAI and Full-Stack Builder" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=760&height=56&lines=172+PRs+merged+into+Elastic%2C+AWS+Labs%2C+Microsoft+%26+more+%F0%9F%8C%8D;I+build+LLM+agents+that+don't+hallucinate+numbers+%F0%9F%A7%A0;LangGraph+%C2%B7+RAG+%C2%B7+Vector+Search+%C2%B7+Local+LLMs+%F0%9F%A4%96;Full-stack+APIs+in+Node%2C+Express+%26+FastAPI+%E2%9A%99%EF%B8%8F;Amazon+HackOn+2026+Semi-Finalist+%F0%9F%8F%86;LeetCode+1711%2B+%C2%B7+500%2B+problems+in+C%2B%2B+%F0%9F%92%A1;Open+to+SDE+%2F+AI+%2F+GenAI+roles+from+Jan+2027+%F0%9F%9A%80" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=760&height=56&lines=176+PRs+merged+into+Elastic%2C+AWS+Labs%2C+Microsoft+%26+more+%F0%9F%8C%8D;I+build+LLM+agents+that+don't+hallucinate+numbers+%F0%9F%A7%A0;LangGraph+%C2%B7+RAG+%C2%B7+Vector+Search+%C2%B7+Local+LLMs+%F0%9F%A4%96;Full-stack+APIs+in+Node%2C+Express+%26+FastAPI+%E2%9A%99%EF%B8%8F;Amazon+HackOn+2026+Semi-Finalist+%F0%9F%8F%86;LeetCode+1711%2B+%C2%B7+500%2B+problems+in+C%2B%2B+%F0%9F%92%A1;Open+to+SDE+%2F+AI+%2F+GenAI+roles+from+Jan+2027+%F0%9F%9A%80" alt="Typing animation" />
 
 <p>
   <img src="https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20Work-SDE%20%C2%B7%20AI%20%C2%B7%20GenAI-16a34a?style=for-the-badge" alt="Open to work" />
   <img src="https://img.shields.io/badge/Available-Jan%202027-0e7490?style=for-the-badge" alt="Available from January 2027" />
-  <a href="#-open-source-contributions"><img src="https://img.shields.io/badge/Open%20Source-172%20merged%20PRs-f59e0b?style=for-the-badge&logo=git&logoColor=white" alt="172 merged open source PRs" /></a>
+  <a href="#-open-source-contributions"><img src="https://img.shields.io/badge/Open%20Source-176%20merged%20PRs-f59e0b?style=for-the-badge&logo=git&logoColor=white" alt="176 merged open source PRs" /></a>
 </p>
 
 <p>
@@ -32,7 +32,7 @@
 
 > [!IMPORTANT]
 > ### ⚡ Recruiter TL;DR — 30 seconds
-> - 🌍 **172 pull requests merged upstream** — into **Elastic** (Beats, Elastic Agent, EUI, APM Java Agent), **AWS Labs** (Visual Asset Management System, GraphRAG Toolkit), **Microsoft** (HVE Core, Agent Framework), **Google Cloud** (k8s-aibom), **Temporal** and **Kiwix**. Bug fixes in Python, TypeScript, Rust and Java, React performance and accessibility work, scraper features, and a long tail of docs cleanup. [Every PR is linked below ↓](#-open-source-contributions)
+> - 🌍 **176 pull requests merged upstream** — into **Elastic** (Beats, Elastic Agent, EUI, APM Java Agent), **AWS Labs** (Visual Asset Management System, GraphRAG Toolkit), **Microsoft** (HVE Core, Agent Framework), **Google Cloud** (k8s-aibom), **Temporal** and **Kiwix**. Bug fixes in Python, TypeScript, Rust and Java, React performance and accessibility work, scraper features, and a long tail of docs cleanup. [Every PR is linked below ↓](#-open-source-contributions)
 > - 🎓 **Final-year B.Tech, BIT Mesra** (Class of 2027) · available for **SDE internships from Jan 2027** and **full-time SDE / AI / GenAI roles**
 > - 🤖 **Builds production-shaped GenAI systems** — a 7-node **LangGraph** agent over CSV/Excel/MongoDB with **RAG + vector search** on a **local Llama 3**, designed so the LLM *narrates* results and never does the math
 > - 💼 **Software Engineer Intern @ Mojingo** — shipped **12+ REST APIs** with JWT + RBAC and cut API latency **~15%** through MongoDB indexing and query tuning
@@ -51,7 +51,7 @@ class AnshumanPrakash:
     experience = ["Software Engineer Intern @ Mojingo (Jan – Mar 2026)"]
 
     open_source = {
-        "merged_prs": 172,
+        "merged_prs": 176,
         "orgs":       ["Elastic", "Microsoft", "Google Cloud", "AWS Labs", "Temporal", "Kiwix"],
         "languages":  ["Rust", "Python", "TypeScript/React", "Go", "Java", "YAML", "Markdown"],
     }
@@ -80,13 +80,13 @@ class AnshumanPrakash:
 
 ## 🌍 Open Source Contributions
 
-> **172 merged PRs · 11 repositories · 6 organisations** — every one reviewed and approved by the project's own maintainers. Click any PR to read the diff and the review thread.
+> **176 merged PRs · 11 repositories · 6 organisations** — every one reviewed and approved by the project's own maintainers. Click any PR to read the diff and the review thread.
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/Elastic-39%20PRs-005571?style=for-the-badge&logo=elastic&logoColor=white" alt="Elastic — 39 PRs" />
-<img src="https://img.shields.io/badge/AWS%20Labs-71%20PRs-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Labs — 71 PRs" />
-<img src="https://img.shields.io/badge/Microsoft-40%20PRs-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft — 40 PRs" />
+<img src="https://img.shields.io/badge/AWS%20Labs-87%20PRs-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Labs — 87 PRs" />
+<img src="https://img.shields.io/badge/Microsoft-41%20PRs-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft — 41 PRs" />
 <img src="https://img.shields.io/badge/Google%20Cloud-7%20PRs-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud — 7 PRs" />
 <img src="https://img.shields.io/badge/Temporal-1%20PR-000000?style=for-the-badge&logo=temporal&logoColor=white" alt="Temporal — 1 PR" />
 <img src="https://img.shields.io/badge/Kiwix-1%20PR-111827?style=for-the-badge" alt="Kiwix — 1 PR" />
@@ -113,7 +113,7 @@ class AnshumanPrakash:
 | <img src="https://img.shields.io/badge/-Kiwix-111827?style=flat-square" alt="Kiwix" /> | `kiwix/kiwix-android` | Rephrased the Wi-Fi hotspot book-selection UI text (closes #5208) for the offline-Wikipedia Android app | 🎨 UX copy · Android | [#5209](https://github.com/kiwix/kiwix-android/pull/5209) |
 
 <details>
-<summary><b>📜 All 172 merged PRs — expand</b></summary>
+<summary><b>📜 All 176 merged PRs — expand</b></summary>
 <br/>
 
 **Elastic · `elastic/beats` (24)**
@@ -150,7 +150,7 @@ class AnshumanPrakash:
 - [#17403](https://github.com/elastic/elastic-agent/pull/17403) — Fix typos in install help, enroll error and Helm values comments
 - [#17401](https://github.com/elastic/elastic-agent/pull/17401) — Fix article before "contrib" in EDOT authentication docs
 - [#17400](https://github.com/elastic/elastic-agent/pull/17400) — Fix spelling in release notes, changelog entries and kustomize README
-- [#17296](https://github.com/elastic/elastic-agent/pull/17296) — Fix typos and grammar in runtime errors, enroll help and docs
+- [#17696](https://github.com/elastic/elastic-agent/pull/17696) — Fix typos and grammar in runtime errors, enroll help and docs
 
 **Elastic · `elastic/apm-agent-java` (1)**
 - [#4600](https://github.com/elastic/apm-agent-java/pull/4600) — Fix NoSuchMethodError in Log4j 2.7 log correlation
@@ -163,8 +163,11 @@ class AnshumanPrakash:
 - [#10186](https://github.com/elastic/eui/pull/10186) — [EuiPagination] Memoize styles
 - [#10184](https://github.com/elastic/eui/pull/10184) — [EuiFormControlLayout] Memoize icon styles
 
-**AWS Labs · `awslabs/visual-asset-management-system` (82)**
+**AWS Labs · `awslabs/visual-asset-management-system` (85)**
+- [#2744](https://github.com/awslabs/visual-asset-management-system/pull/2744) — fix(pcPotreeViewer): refuse a file an earlier workflow step wrote with a message
+- [#2743](https://github.com/awslabs/visual-asset-management-system/pull/2743) — fix(backend): state the bulk download budget's key count as it depends on the URL
 - [#2721](https://github.com/awslabs/visual-asset-management-system/pull/2721) — fix(assets): name the metadata limit when a copy, move or rename is refused
+- [#2720](https://github.com/awslabs/visual-asset-management-system/pull/2720) — fix(cdk): remove the SNS grants the subscription and bucket sync code never calls
 - [#2719](https://github.com/awslabs/visual-asset-management-system/pull/2719) — fix(search): index non-ASCII S3 user metadata as its text
 - [#2718](https://github.com/awslabs/visual-asset-management-system/pull/2718) — fix(backend): count only the file list in the bulk download size pre-check
 - [#2717](https://github.com/awslabs/visual-asset-management-system/pull/2717) — fix(bucket-sync): check a created object exists before resolving its database
@@ -243,7 +246,7 @@ class AnshumanPrakash:
 - [#1226](https://github.com/awslabs/visual-asset-management-system/pull/1226) — docs: put the Robotics Data Viewer note under its own 2.7.0 bullet
 - [#1225](https://github.com/awslabs/visual-asset-management-system/pull/1225) — docs(uninstall): drop REST API access from the named log group list
 - [#1173](https://github.com/awslabs/visual-asset-management-system/pull/1173) — docs: say that extension patterns do not apply to container selections
-- [#1172](https://github.com/awslabs/visual-asset-management-system/pull/1172) — fix(docs): correct the SSM prefix comments and the MCP tier table
+- [#1176](https://github.com/awslabs/visual-asset-management-system/pull/1176) — fix(docs): correct the SSM prefix comments and the MCP tier table
 - [#1171](https://github.com/awslabs/visual-asset-management-system/pull/1171) — fix(cli): name inline_controlled_list in metadata-schema create help
 - [#1170](https://github.com/awslabs/visual-asset-management-system/pull/1170) — fix(docs): list both state machine log group spellings in the uninstall guide
 
@@ -251,10 +254,11 @@ class AnshumanPrakash:
 - [#757](https://github.com/awslabs/graphrag-toolkit/pull/757) — [FEATURE] Reuse the build stage's worker pool across batches
 - [#629](https://github.com/awslabs/graphrag-toolkit/pull/629) — [FIX] Use the CloudFormation waiter for --prev-stack deletion
 
-**Microsoft · `microsoft/hve-core` (39)**
+**Microsoft · `microsoft/hve-core` (40)**
 - [#3569](https://github.com/microsoft/hve-core/pull/3569) — docs(templates): say the Security Planner does not fill the security plan template
 - [#3568](https://github.com/microsoft/hve-core/pull/3568) — docs(templates): revalidate the user journey template and its consumer
 - [#3566](https://github.com/microsoft/hve-core/pull/3566) — docs(rai-planning): correct artifacts, review dimensions and autonomy tiers in the handoff pipeline
+- [#3563](https://github.com/microsoft/hve-core/pull/3563) — docs(mural): correct where tokens live and the auth subcommand flags
 - [#3562](https://github.com/microsoft/hve-core/pull/3562) — docs(accessibility): correct the planner's tier, Phase 5 outputs and cross-planner flows
 - [#3578](https://github.com/microsoft/hve-core/pull/3578) — docs(adrs): record the ADR Creator artifact moves in ADR 0001
 - [#3577](https://github.com/microsoft/hve-core/pull/3577) — docs(adrs): revalidate ADR 0003 and record implementation state
@@ -345,7 +349,7 @@ class AnshumanPrakash:
 
 **Open Source Contributor** · **Elastic · Microsoft · Google Cloud · AWS Labs · Temporal · Kiwix** · *Remote* · `Oct 2026 – present`
 
-- **172 merged pull requests** across **11 repositories**, each reviewed and approved by upstream maintainers
+- **176 merged pull requests** across **11 repositories**, each reviewed and approved by upstream maintainers
 - Fixed a resource leak in **Temporal's Rust SDK**, a stale-state bug in **Microsoft Agent Framework** (Python), a Log4j 2.7 crash in **Elastic's APM Java agent**, and a CloudFormation race in **AWS GraphRAG Toolkit**
 - Landed **82 PRs in AWS Labs' Visual Asset Management System** — backend, CLI, pipeline and React web-client fixes plus docs corrections
 - Memoized component styles in **Elastic EUI** (React) and extended **Google Cloud's k8s-aibom** scraper to detect six new AI inference images
@@ -502,7 +506,7 @@ One platform for everything a student juggles: academics, attendance, deadlines,
 
 | | |
 |:--:|:--|
-| 🌍 | **172 merged open source PRs** across Elastic, AWS Labs, Microsoft, Google Cloud, Temporal and Kiwix |
+| 🌍 | **176 merged open source PRs** across Elastic, AWS Labs, Microsoft, Google Cloud, Temporal and Kiwix |
 | 🥇 | **Amazon HackOn 2026 — Semi-Finalist** · among the top teams nationwide with CampusFlow |
 | 🏦 | **NatWest Group Hackathon** · built NakedData for the "Talk to Data" self-service intelligence challenge |
 | 🧠 | **LeetCode 1711+** · top **14%** globally · **500+** DSA problems solved in C++ |
